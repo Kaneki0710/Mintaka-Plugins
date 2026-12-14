@@ -21,6 +21,16 @@
       "sha256": "16904d942a22186eea0ae31ade40c3f9b215884d94b6c715d1e0ba57d3912fbb"
     },
     {
+      "id": "musica",
+      "nome": "Música",
+      "descricao": "Mostra na barra a música ou o vídeo que está tocando, com botões de voltar, tocar/pausar e passar. Precisa da versão 1.2 ou mais nova.",
+      "versao": "1.0",
+      "autor": "Mintaka",
+      "icone": "som",
+      "detalhes": "Funciona com Spotify, navegadores e outros programas que aparecem no controle de mídia do Windows, sem login nem chave. Aparece na barra normal, na barra de cima ou no dock, na cor do tema, e some quando não há nada aberto.\n\nUm botão apagado quer dizer que o programa não aceita aquele comando. Clicar na capa ou no título também toca e pausa. Com vários programas abertos, mostra o que está tocando.\n\nO que você ouve não é guardado em lugar nenhum. Precisa do Mintaka (antigo Orion) 1.2 ou mais novo.",
+      "sha256": "9d6c36a09b4ecc755ed28b276131c503ca7f9cc4f2e66d5f24be822ae0df0807"
+    },
+    {
       "id": "orion_viewer",
       "nome": "Orion Viewer",
       "descricao": "Abre e edita fotos, GIFs, vídeos, músicas, textos, código, planilhas e PDF num lugar só. Aparece como \"Orion\" no \"Abrir com\" do Windows.",
